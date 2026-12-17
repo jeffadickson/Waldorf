@@ -18,8 +18,14 @@ def main():
     hashes = {line[66:]: line[:64] for line in entries}
     parts = json.loads((root / "parts.json").read_text(encoding="utf-8"))
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--lcf", action="store_true", help="Restore and verify only the LCF directory")
-    if parser.parse_args().lcf:
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument("--lcf", action="store_true", help="Restore and verify only the LCF directory")
+    group.add_argument("--fieldwork", action="store_true", help="Restore and verify only Fieldwork")
+    opts = parser.parse_args()
+    if opts.fieldwork:
+        hashes = {k:v for k,v in hashes.items() if k.startswith("Fieldwork/")}
+        parts = {k:v for k,v in parts.items() if k.startswith("Fieldwork/")}
+    elif opts.lcf:
         hashes = {k:v for k,v in hashes.items() if k.startswith("LCF/")}
         parts = {k:v for k,v in parts.items() if k.startswith("LCF/")}
     for name, files in parts.items():

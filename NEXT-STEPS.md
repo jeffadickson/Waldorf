@@ -2,6 +2,12 @@
 
 No requests have been sent. Keep the original scans, date received, agency, index number and any reuse terms with each response. Record negative searches too.
 
+## Waldorf and Foothill priorities
+
+* Obtain Los Angeles County instrument 2266 recorded April 26, 1966, cited on [RS 168/19](Surveys/RS168-019.pdf). Check the legal description and any attachments.
+* Check 1964 instrument 4594 and Resolution 14980. Request original approved grading plans, as-graded sections and inspections for Tract 28337, MB 725/51–56, sheet 6, lots 68–71 below Waldorf. Search under Leonard H. Gowdy, RCE 4823, and Amberwood Construction Corp. See the [survey guide](Fieldwork/Waldorf/Waldorf-Survey-Guide.pdf).
+* Locate the Spaulding acquisition reported in [October 1943](Fieldwork/README.md) to distinguish the second nine from earlier riding trails.
+
 ## 1. Where was earth excavated and deposited?
 
 Send to [Glendale City Clerk](https://www.glendaleca.gov/government/departments/city-clerk/services/public-records-request) and separately to [Los Angeles County Public Works](https://pw.lacounty.gov/general/faq/dspQuestionForm.cfm?AppSubject=Question). The tract crosses the historical jurisdiction boundary.

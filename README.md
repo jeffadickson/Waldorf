@@ -2,6 +2,12 @@
 
 **La Cañada Flintridge and Glendale, California · 1914–2026**
 
+## Foothill and Waldorf fieldwork
+
+[Golf courses, riding trails and freeway photographs](Fieldwork/README.md) · [1922 golf map](Fieldwork/Golf/Flintridge-Park-1922.jpg) · [Original 1920 promotion](Fieldwork/Golf/Flintridge-1920.pdf) · [Waldorf survey guide](Fieldwork/Waldorf/Waldorf-Survey-Guide.pdf) · [1999 survey](Surveys/RS168-019.pdf)
+
+Run `python3 restore.py --fieldwork` after cloning to assemble the full photo atlas, 1966 map and research ZIP and verify the Fieldwork files.
+
 In the 1938 aerial, two pale lines approach the present end of Waldorf Road. One sweeps west toward a hairpin on St. Katherine Drive. The other is barely visible in the brush. It bends toward Waldorf near 807. Why is it so hard to match either line to the neighborhood today?
 
 [Read the investigation](FINDINGS.md) · [Sources and map sheets](REFERENCES.md) · [Records still needed](NEXT-STEPS.md) · [Flight index](Sources.csv)
