@@ -1,0 +1,20 @@
+[
+  {
+    "title": "USGS 1 Meter 11 x38y379 CA_LosAngeles_B23",
+    "publicationDate": "2025-08-11",
+    "downloadURL": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_LosAngeles_B23/TIFF/USGS_1M_11_x38y379_CA_LosAngeles_B23.tif",
+    "metaUrl": "https://www.sciencebase.gov/catalog/item/689bf41fd4be0276bfcb20aa"
+  },
+  {
+    "title": "USGS 1 Meter 11 x39y379 CA_2025LosAngelesPostWildfire_C25",
+    "publicationDate": "2025-09-16",
+    "downloadURL": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_2025LosAngelesPostWildfire_C25/TIFF/USGS_1M_11_x39y379_CA_2025LosAngelesPostWildfire_C25.tif",
+    "metaUrl": "https://www.sciencebase.gov/catalog/item/68ca1890d4be0274ff4eacc8"
+  },
+  {
+    "title": "USGS 1 Meter 11 x39y379 CA_LosAngeles_B23",
+    "publicationDate": "2025-08-11",
+    "downloadURL": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_LosAngeles_B23/TIFF/USGS_1M_11_x39y379_CA_LosAngeles_B23.tif",
+    "metaUrl": "https://www.sciencebase.gov/catalog/item/689bf41bd4be0276bfcb2090"
+  }
+]

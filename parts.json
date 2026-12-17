@@ -141,5 +141,30 @@
     "parts/Waldorf-Time-Machine.html/000",
     "parts/Waldorf-Time-Machine.html/001",
     "parts/Waldorf-Time-Machine.html/002"
+  ],
+  "LCF/LCF-Flight.mp4": [
+    "parts/LCF/LCF-Flight.mp4/000",
+    "parts/LCF/LCF-Flight.mp4/001",
+    "parts/LCF/LCF-Flight.mp4/002"
+  ],
+  "LCF/LCF-Historic-3D.html": [
+    "parts/LCF/LCF-Historic-3D.html/000",
+    "parts/LCF/LCF-Historic-3D.html/001",
+    "parts/LCF/LCF-Historic-3D.html/002"
+  ],
+  "LCF/LCF-Time-Lapse.mp4": [
+    "parts/LCF/LCF-Time-Lapse.mp4/000",
+    "parts/LCF/LCF-Time-Lapse.mp4/001"
+  ],
+  "LCF/Map-1953.tif": [
+    "parts/LCF/Map-1953.tif/000",
+    "parts/LCF/Map-1953.tif/001",
+    "parts/LCF/Map-1953.tif/002",
+    "parts/LCF/Map-1953.tif/003",
+    "parts/LCF/Map-1953.tif/004"
+  ],
+  "LCF/Waldorf-Transition.mp4": [
+    "parts/LCF/Waldorf-Transition.mp4/000",
+    "parts/LCF/Waldorf-Transition.mp4/001"
   ]
 }

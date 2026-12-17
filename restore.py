@@ -1,4 +1,5 @@
 """Restore the large files from a downloaded copy of the repository."""
+import argparse
 import urllib.request, hashlib, json, os, shutil, tempfile
 from pathlib import Path
 root = Path(__file__).resolve().parent
@@ -16,6 +17,11 @@ def main():
     entries = (root / "SHA256SUMS").read_text(encoding="utf-8").splitlines()
     hashes = {line[66:]: line[:64] for line in entries}
     parts = json.loads((root / "parts.json").read_text(encoding="utf-8"))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--lcf", action="store_true", help="Restore and verify only the LCF directory")
+    if parser.parse_args().lcf:
+        hashes = {k:v for k,v in hashes.items() if k.startswith("LCF/")}
+        parts = {k:v for k,v in parts.items() if k.startswith("LCF/")}
     for name, files in parts.items():
         target = local(name)
         if target.exists():

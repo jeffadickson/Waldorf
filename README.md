@@ -8,6 +8,33 @@ In the 1938 aerial, two pale lines approach the present end of Waldorf Road. One
 
 ![The two traces on the 1938 aerial](Views/page-101.jpg)
 
+## See the 210 take shape
+
+Download [Freeway.html](LCF/Freeway.html) using GitHub’s **Download raw file** button and open it in a browser. Start at the western grading site. Choose **Compare with 1968** and drag the divider across the March 1971 frame. Then select **Full corridor** and May 1975 to follow the completed route through town.
+
+![1968, 1971 and 1976 on the western approach](LCF/210-sequence.jpg)
+
+The broad diagonal clearing cuts through the street grid on the western approach. [UCSB flight TG-2755, frame 29-53](https://mil.library.ucsb.edu/ap_images/tg-2755/tg-2755_29-53.tif) ends west of the central tunnel. For views inside La Cañada during the gap, the [Lanterman House exhibit](https://www.lantermanhouse.org/freeway-exhibit) documents the tunnel work, demolition and opening on November 30, 1972. The viewer links directly to the Valley Sun images. [Freeway frame index](LCF/Freeway-frames.csv) · [Construction and terrain notes](LCF/README.md)
+
+## Explore La Cañada Flintridge in 3D
+
+[Download the compact viewer](LCF/LCF-Explore.html) and open the saved file locally. Use **Overhead** to compare maps, **Waldorf** for the ridge or **Orbit** for a rotating view. The middle slider fades the 1953 survey sheet over any photograph. **Modern contours** selects the updated lidar surface.
+
+| Question | Best starting point |
+|---|---|
+| How did development spread from 1928 onward? | [City aerial timeline](LCF/LCF-Timeline.html) · [95 source frames](LCF/LCF-Frames.csv) |
+| How does the terrain look in a 3D application? | [1928 aerial](LCF/LCF-1928.glb) · [1953 survey](LCF/LCF-Survey.glb) · [Modern contours](LCF/LCF-Modern.glb) · [Tabletop USDZ](LCF/LCF-Tabletop.usdz) |
+| What changed near 807? | [Ridge timeline and cut/fill view](LCF/Waldorf-Timeline.html) · [Interpretation](LCF/Read-me.md) |
+| Did a bridle path cross Lot 35? | [Compare two historic map fits](LCF/Bridle-Paths.html). The same ink shifts roughly 1,200 feet near 807, so the crossing remains unresolved. |
+| Which elevations can I inspect in GIS? | [Early estimate](LCF/Historic-grid.tif) · [Recent 4 m grid](LCF/Recent-4m.tif) · [100 ft contours](LCF/Recent-100ft.gpkg) · [Tile sources](LCF/Lidar-sources.json) |
+
+**Read the dates separately.** The 1953 Pasadena sheet combines field surveys from 1924, 1925, 1933 and 1934. The estimated early mesh uses those contours, modern elevation guidance and local stereo estimates. The updated modern mesh uses USGS lidar products published in 2025. Moving the terrain slider blends two surfaces. No survey establishes the intermediate heights or a precise volume of earth moved. [Model method and limitations](LCF/LCF-Guide.md)
+
+### Restore the large downloads
+
+For the new models and videos only, extract the repository ZIP or clone it and run `python3 restore.py --lcf` from the repository root. On Windows use `py restore.py --lcf`. No third-party packages or network connection are required for this step. It assembles the original high-resolution viewer, survey raster and videos from numbered files and verifies the new collection. The standalone HTML links above work without restoration.
+
+
 ## Fly around the ridge
 
 [Watch the 30-second orbit](Waldorf-Orbit.mp4) or explore the interactive model.
