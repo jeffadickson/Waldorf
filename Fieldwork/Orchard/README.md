@@ -39,11 +39,12 @@ The [February 28, 2008 UCSB frame](https://mil.library.ucsb.edu/ap_images/eag-18
 
 [MovieMaps](https://moviemaps.org/episodes/bs) identifies the former house in *Swan Song* (1974). This is Block 5, Lot 13, APN 5821-007-011 across Flintridge from the orchard. The [IMDb listing](https://www.imdb.com/title/tt0071351/locations/) gives 2022 for demolition, which conflicts with earlier evidence.
 
+- **By 2003** — A local resident recalls that the house was already gone. This is the earliest reported observation of the vacant site. The February 2008 aerial independently confirms the later condition.
 - [Tax and permit history](https://www.realtor.com/realestateandhomes-detail/861-Flintridge-Ave_La-Canada-Flintridge_CA_91011_M21278-79314) lists land at $2,276,291 and improvements at just $5,306 in 2007. This suggests a mostly cleared site. It cannot date a demolition. The same source lists new-home permits through 2025.
-- [Sale history](https://www.redfin.com/CA/La-Canada-Flintridge/861-Flintridge-Ave-91011/home/7249845) shows a February 2004 sale and a sale in April 2015. The [2015 listing](https://www.coldwellbankerhomes.com/ca/la-canada-flintridge/861-flintridge-avenue/pid_3162678/) offered a building lot and described work on alternative wastewater treatment.
+- [Sale history](https://www.redfin.com/CA/La-Canada-Flintridge/861-Flintridge-Ave-91011/home/7249845) shows listings in 2002 and 2003, followed by sales in February 2004 and April 2015. The sale dates do not establish when the house came down. The [2015 listing](https://www.coldwellbankerhomes.com/ca/la-canada-flintridge/861-flintridge-avenue/pid_3162678/) offered a building lot and described work on alternative wastewater treatment.
 - [May 30, 2019 reporting](https://www.latimes.com/socal/la-canada-valley-sun/news/tn-vsl-me-flintridge-avenue-mansion-approved-20190530-story.html) describes the long vacancy. The buyer reported septic issues affecting soil, a settlement involving the prior owner, and a required leach field. Commissioners approved the replacement project 4–1. [July 31 coverage](https://www.latimes.com/socal/la-canada-valley-sun/news/story/2019-07-31/neighbors-appeal-removal-flintridge-oaks) places it at Woodleigh and documents an appeal over two oaks.
 
-The wastewater constraints help explain the delay in rebuilding. The original removal date and reason still need the demolition permit, final inspection or assessor change record. Start with 2004–07 and expand the search if necessary.
+The wastewater constraints help explain the delay in rebuilding. The original removal date and reason still need the demolition permit, final inspection or assessor change record. Search through 2003 and work backward. The original listing sheets for CRMLS P0-2221315 (March 2002) and 22019001 (May 2003) may show whether the property was already marketed as land.
 
 ## Sources and restoration
 
