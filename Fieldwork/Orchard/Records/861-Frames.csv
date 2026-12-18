@@ -1,0 +1,10 @@
+Flight,Frame,UCSB original,SHA256 of original,Location in source or note
+TG_7600,14A-16,https://mil.library.ucsb.edu/ap_images/tg-7600/tg-7600_14a-16.tif,afe0efe7eefc4560329699c93d15198dd71a507125e403c9d62367c929d9e338,rotate clockwise 90 degrees then center 2206 2415
+WAC_89CA,2-130,https://mil.library.ucsb.edu/ap_images/wac-89ca/wac-89ca_2-130.tif,728656abf4e9541db4fa5c22dfffdae6ab3a57b186f849648edaabaedb447d91,5835 3867
+AMI_LA_91A,1A,https://mil.library.ucsb.edu/ap_images/ami-la-91a/ami-la-91a_1a.tif,267b5622bf5645b3277c1a094ce3c175684f075cc3ea8fe2b5a19f8c0aa1266e,1991 frame misses site along south edge. Excluded.
+NAPP_2C,6858-59,https://mil.library.ucsb.edu/ap_images/napp-2c/napp-2c_6858-59.tif,4030f64fa7a0f2671e1730f81207e0ef6df25b015b095f1ec1ec2d16db0da9da,4171 4676
+NAPP_3C,12461-105,https://mil.library.ucsb.edu/ap_images/napp-3c/napp-3c_12461-105.tif,d0a290f818b8337831816095657180d37ab979bd8bc75c4a992fba501def203d,4198 4562
+NAPP_2C,6858-60,https://mil.library.ucsb.edu/ap_images/napp-2c/napp-2c_6858-60.tif,d7d8d666cc47637b940e2b4359a24074d78ebc4e2d2353eb91948297c999fc44,4241 2686
+NAPP_2C,6858-93,https://mil.library.ucsb.edu/ap_images/napp-2c/napp-2c_6858-93.tif,74bb81716b1e0bbbfb93027e058e6eea2cb6d7a13b7fc4994ffc2a321cb36bb6,660 2705
+NAPP_3C,12461-107,https://mil.library.ucsb.edu/ap_images/napp-3c/napp-3c_12461-107.tif,4d2f255c6f12683831c02ddbd168824139e5180e19be2eb52a9e4aa2a0032770,4033 539
+EAG-18,1634,https://mil.library.ucsb.edu/ap_images/eag-18/eag-18_1634.tif,2c86860eb0a7427e7969ae5b3a6bbeac6bc68886cd3d7b70b81cd4015dec038e,See 2008 crop instructions in README

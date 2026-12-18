@@ -32,6 +32,36 @@ The 1930 map shows a 20-foot strip at the southeast edge of the property, runnin
 
 ## The Columbo house at 861 Flintridge
 
+**The main house came down between October 1992 and January 1994.** The [2008 settlement, recital C](Records/861-Settlement-pp38-39.pdf) gives this range and describes a roughly 4,000-square-foot house and a surviving 850-square-foot cabana identified on a 1970 permit. See [the full City Council packet, August 6, 2019, item 10, PDF page 38](https://lacanadaflintridge-ca.granicus.com/MetaViewer.php?view_id=4&clip_id=260&meta_id=24368#page=38). A local recollection puts the demolition around 1992. An April 7, 1993 sale falls inside the interval. The evidence does not establish which owner removed the house or why.
+
+![Six views of the Woodleigh corner](861-Timeline.jpg)
+
+Three overlapping photographs from May 31, 1994 show a light clearing near the former house. Compare [6858-59](Records/861-1994-6858-59.jpg), [6858-60](Records/861-1994-6858-60.jpg) and [6858-93](Records/861-1994-6858-93.jpg). These are three views on one day. The nearby 1991 frame falls short of the site. The [frame index](Records/861-Frames.csv) lists original UCSB TIFF links, file digests and approximate crop centers in pixels from the top left. The timeline uses matched neighborhood features, a local rotation and scale, and a modern parcel outline. Allow several metres of offset and larger errors near edges. Tree cover limits interpretation of small structures.
+
+### The lawsuit concerned rebuilding
+
+In *Unanue v. County of Los Angeles*, Los Angeles Superior Court EC 040 099, the later owner challenged the county's denial of an alternative wastewater system. The settlement describes a January 2005 filing, a site without public sewer access, and proposed soil replacement and percolation tests. It records no causal link between those wastewater issues and the earlier demolition. See pp. 38–45 and the separate conditional sewer easement agreement beginning on p. 46.
+
+### What the city actually permitted in 2022
+
+ConnectLCF returned 33 permits for 861 Flintridge and the same count for parcel 5821007011. The earliest application in the address results was in 2020. The city restricts attachments to contacts on the case. Its public summaries identify the structures.
+
+| City record | Issued | Finalized | Scope |
+| --- | --- | --- | --- |
+| [DEMO-2022-0001](https://lacanadaflintridgeca-energovpub.tylerhost.net/Apps/SelfService#/permit/fd0f92dd-33fd-4d63-933c-872fb1cfb41e) | Feb 3, 2022 | Aug 17, 2023 | Pool house, 945 sq ft, kitchen, one bathroom and no bedrooms |
+| [DEMO-2022-0041](https://lacanadaflintridgeca-energovpub.tylerhost.net/Apps/SelfService#/permit/6053179d-da41-4506-a6ad-264f5e943674) | Mar 29, 2022 | Aug 17, 2023 | Swimming pool |
+| [SEW-2022-0049](https://lacanadaflintridgeca-energovpub.tylerhost.net/Apps/SelfService#/permit/bf2d019f-88e5-4045-b006-204efe991ba1) | Dec 8, 2022 | Jul 29, 2025 | 2,500-gallon MicroSepTec tank and Geo Flow disposal |
+
+The difference between 850 and 945 sq ft is unresolved. Permit dates are administrative milestones. The work may have occurred between issue and finalization.
+
+### Two archival searches still open
+
+The [city archive](https://portal.laserfiche.com/portal/Browse.aspx?repo=r-2216dba0) and the online permit results did not yield the main-house permit. [City records request form](https://portal.laserfiche.com/n6789/forms/PRA) — suggested text, unsent.
+
+> Please supply the original demolition permit, application, inspection and final sign-off, and any legacy permit ledger or microfilm index entries for removal of the approximately 4,000-square-foot principal residence at 861 Flintridge Avenue, corner of Woodleigh Lane, APN 5821-007-011. The owner removed the residence between October 1992 and January 1994 according to recital C of the settlement in EC 040 099. Please include records from 1992 through 1994 and the 1970 cabana permit if available. The two 2022 demolition permits cover separate structures.
+
+The [public listing history](https://www.redfin.com/CA/La-Canada-Flintridge/861-Flintridge-Ave-91011/home/7249845) gives CRMLS P0-2221315 (March 17, 2002) and 22019001 (May 3, 2003). Additional SDMLS leads are 301816957 (March 25, 2002) and 301816915 (January 5, 2003). The original marketing remarks and photos were unavailable publicly. Ask [Pasadena-Foothills Realtors MLS support](https://pfar.org/support/) about archival access to the property class, public remarks, photos and any septic disclosures. The retrospective 945-square-foot figure matches the pool house permit. It is unreliable for calculating the main house's price per square foot.
+
 ![The cleared lot in 2008 and the replacement house](861-Flintridge.jpg)
 
 The [February 28, 2008 UCSB frame](https://mil.library.ucsb.edu/ap_images/eag-18/eag-18_1634.tif) shows open ground where the present house stands. The frame margin supplies the date. To reproduce the view, crop the full-resolution TIFF to pixels (650,3600) through (4350,7300), rotate 90 degrees clockwise and take a 750-pixel square centered near (1283,884) in that rotated crop. Rotate one degree counterclockwise. The registration uses surrounding roofs, with 825 as a cross-check.
@@ -39,12 +69,10 @@ The [February 28, 2008 UCSB frame](https://mil.library.ucsb.edu/ap_images/eag-18
 
 [MovieMaps](https://moviemaps.org/episodes/bs) identifies the former house in *Swan Song* (1974). This is Block 5, Lot 13, APN 5821-007-011 across Flintridge from the orchard. The [IMDb listing](https://www.imdb.com/title/tt0071351/locations/) gives 2022 for demolition, which conflicts with earlier evidence.
 
-- **By 2003** — A local resident recalls that the house was already gone. This is the earliest reported observation of the vacant site. The February 2008 aerial independently confirms the later condition.
 - [Tax and permit history](https://www.realtor.com/realestateandhomes-detail/861-Flintridge-Ave_La-Canada-Flintridge_CA_91011_M21278-79314) lists land at $2,276,291 and improvements at just $5,306 in 2007. This suggests a mostly cleared site. It cannot date a demolition. The same source lists new-home permits through 2025.
 - [Sale history](https://www.redfin.com/CA/La-Canada-Flintridge/861-Flintridge-Ave-91011/home/7249845) shows listings in 2002 and 2003, followed by sales in February 2004 and April 2015. The sale dates do not establish when the house came down. The [2015 listing](https://www.coldwellbankerhomes.com/ca/la-canada-flintridge/861-flintridge-avenue/pid_3162678/) offered a building lot and described work on alternative wastewater treatment.
 - [May 30, 2019 reporting](https://www.latimes.com/socal/la-canada-valley-sun/news/tn-vsl-me-flintridge-avenue-mansion-approved-20190530-story.html) describes the long vacancy. The buyer reported septic issues affecting soil, a settlement involving the prior owner, and a required leach field. Commissioners approved the replacement project 4–1. [July 31 coverage](https://www.latimes.com/socal/la-canada-valley-sun/news/story/2019-07-31/neighbors-appeal-removal-flintridge-oaks) places it at Woodleigh and documents an appeal over two oaks.
 
-The wastewater constraints help explain the delay in rebuilding. The original removal date and reason still need the demolition permit, final inspection or assessor change record. Search through 2003 and work backward. The original listing sheets for CRMLS P0-2221315 (March 2002) and 22019001 (May 2003) may show whether the property was already marketed as land.
 
 ## Sources and restoration
 
