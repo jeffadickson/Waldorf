@@ -21,8 +21,12 @@ def main():
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--lcf", action="store_true", help="Restore and verify only the LCF directory")
     group.add_argument("--fieldwork", action="store_true", help="Restore and verify only Fieldwork")
+    group.add_argument("--orchard", action="store_true", help="Restore and verify only Fieldwork/Orchard")
     opts = parser.parse_args()
-    if opts.fieldwork:
+    if opts.orchard:
+        hashes = {k:v for k,v in hashes.items() if k.startswith("Fieldwork/Orchard/")}
+        parts = {k:v for k,v in parts.items() if k.startswith("Fieldwork/Orchard/")}
+    elif opts.fieldwork:
         hashes = {k:v for k,v in hashes.items() if k.startswith("Fieldwork/")}
         parts = {k:v for k,v in parts.items() if k.startswith("Fieldwork/")}
     elif opts.lcf:

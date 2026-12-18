@@ -1,5 +1,9 @@
 # Golf, horses and the Foothill corridor
 
+[Orchard, Rustic Lane and the Columbo house](Orchard/README.md) · [1928 aerial and recorded map](Orchard/Flintridge-Orchard-1928.pdf)
+
+Run `python3 restore.py --orchard` from the repository root for the orchard atlas and map archives alone. The `--fieldwork` option includes them too.
+
 Start with the [February 12, 1922 sales map](Golf/Flintridge-Park-1922.jpg). Find the clubhouse at the top, then follow the numbered circles around the shaded residential blocks. The words “Golf Course” appear twice. The numbering and shared clubhouse suggest one course wrapped around the lots. The drawing advertises real estate and cannot establish surveyed fairway boundaries.
 
 ## What occupied the land?

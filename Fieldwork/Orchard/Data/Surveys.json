@@ -1,0 +1,217 @@
+{
+ "displayFieldName": "BOOK_PAGE",
+ "fieldAliases": {
+  "OBJECTID": "OBJECTID",
+  "BOOK_PAGE": "BOOK_PAGE",
+  "LOCATION": "LOCATION",
+  "REC_DATE": "REC_DATE",
+  "COLOR": "COLOR",
+  "SHAPE.AREA": "SHAPE.AREA",
+  "SHAPE.LEN": "SHAPE.LEN",
+  "PLS": "PLS",
+  "RCE": "RCE",
+  "LARGE_AREA": "LARGE_AREA",
+  "RS_BOOK": "RS_BOOK"
+ },
+ "geometryType": "esriGeometryPolygon",
+ "spatialReference": {
+  "wkid": 4326,
+  "latestWkid": 4326
+ },
+ "fields": [
+  {
+   "name": "OBJECTID",
+   "type": "esriFieldTypeOID",
+   "alias": "OBJECTID"
+  },
+  {
+   "name": "BOOK_PAGE",
+   "type": "esriFieldTypeString",
+   "alias": "BOOK_PAGE",
+   "length": 7
+  },
+  {
+   "name": "LOCATION",
+   "type": "esriFieldTypeString",
+   "alias": "LOCATION",
+   "length": 50
+  },
+  {
+   "name": "REC_DATE",
+   "type": "esriFieldTypeDate",
+   "alias": "REC_DATE",
+   "length": 8
+  },
+  {
+   "name": "COLOR",
+   "type": "esriFieldTypeString",
+   "alias": "COLOR",
+   "length": 2
+  },
+  {
+   "name": "SHAPE.AREA",
+   "type": "esriFieldTypeDouble",
+   "alias": "SHAPE.AREA"
+  },
+  {
+   "name": "SHAPE.LEN",
+   "type": "esriFieldTypeDouble",
+   "alias": "SHAPE.LEN"
+  },
+  {
+   "name": "PLS",
+   "type": "esriFieldTypeString",
+   "alias": "PLS",
+   "length": 6
+  },
+  {
+   "name": "RCE",
+   "type": "esriFieldTypeString",
+   "alias": "RCE",
+   "length": 6
+  },
+  {
+   "name": "LARGE_AREA",
+   "type": "esriFieldTypeString",
+   "alias": "LARGE_AREA",
+   "length": 1
+  },
+  {
+   "name": "RS_BOOK",
+   "type": "esriFieldTypeString",
+   "alias": "RS_BOOK",
+   "length": 5
+  }
+ ],
+ "features": [
+  {
+   "attributes": {
+    "OBJECTID": 286098,
+    "BOOK_PAGE": "304-088",
+    "LOCATION": "LA CANADA - FLINTRIDGE",
+    "REC_DATE": 1550793600000,
+    "COLOR": "8",
+    "SHAPE.AREA": 138998.330332668,
+    "SHAPE.LEN": 1611.16947788818,
+    "PLS": "6326",
+    "RCE": null,
+    "LARGE_AREA": null,
+    "RS_BOOK": "RS304"
+   },
+   "geometry": {
+    "rings": [
+     [
+      [
+       -118.1961353047004,
+       34.1892729523136
+      ],
+      [
+       -118.19586425101073,
+       34.18915295307924
+      ],
+      [
+       -118.19546831413564,
+       34.188977664332356
+      ],
+      [
+       -118.19547060235926,
+       34.188973532099475
+      ],
+      [
+       -118.19552862489678,
+       34.18886877165149
+      ],
+      [
+       -118.19560216736171,
+       34.18863975475514
+      ],
+      [
+       -118.19573990696757,
+       34.188221621038544
+      ],
+      [
+       -118.19575822762333,
+       34.18816600213521
+      ],
+      [
+       -118.19576451344243,
+       34.18814691970295
+      ],
+      [
+       -118.19576955962451,
+       34.18814852798721
+      ],
+      [
+       -118.19602402810789,
+       34.188229581749205
+      ],
+      [
+       -118.1961105899558,
+       34.18825538070939
+      ],
+      [
+       -118.19619804105692,
+       34.188277982584836
+      ],
+      [
+       -118.1962862633727,
+       34.18829735686827
+      ],
+      [
+       -118.19720399020606,
+       34.18848168612993
+      ],
+      [
+       -118.19730022129706,
+       34.188498739778815
+      ],
+      [
+       -118.19739712653545,
+       34.18851141355438
+      ],
+      [
+       -118.19725447011999,
+       34.18864953993559
+      ],
+      [
+       -118.19715652863069,
+       34.18874437097687
+      ],
+      [
+       -118.19674063179366,
+       34.18914705210006
+      ],
+      [
+       -118.19674004411061,
+       34.18914762178569
+      ],
+      [
+       -118.19649837542285,
+       34.189064066948795
+      ],
+      [
+       -118.19649473523754,
+       34.18906280837071
+      ],
+      [
+       -118.196350401774,
+       34.18921849185923
+      ],
+      [
+       -118.19628104585587,
+       34.18933534960884
+      ],
+      [
+       -118.1962800470603,
+       34.18933703119671
+      ],
+      [
+       -118.1961353047004,
+       34.1892729523136
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,5 +1,9 @@
 # Waldorf Road | A hillside history
 
+[Orchard, Rustic Lane and the Columbo house](Fieldwork/Orchard/README.md) · [1928 aerial and recorded map](Fieldwork/Orchard/Flintridge-Orchard-1928.pdf)
+
+Run `python3 restore.py --orchard` from the repository root for the orchard atlas and map archives alone. The `--fieldwork` option includes them too.
+
 **La Cañada Flintridge and Glendale, California · 1914–2026**
 
 ## Foothill and Waldorf fieldwork
