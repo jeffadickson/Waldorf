@@ -4,6 +4,12 @@
 
 ## Waldorf Road near 807
 
+[Open the April 2026 aerial and matching survey detail](../Waldorf/Waldorf-Pipes.jpg). Marker 1 is the circled A in the original survey. Markers 2 and 3 are display numbers for the two ¾-inch pipes. The original survey uses letters B and C for other features.
+
+The overlay uses the southwest corner of Lot 24, Block 4 of Tract 9575 in the [July 2026 county parcel layer](https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Parcels_July_2026/FeatureServer/1). The estimate for A offsets 15 feet to the centerline and about 10 feet back along the curve. From A the reconstruction follows the 496.91-foot radius (10.07 plus 242.83 feet of arc), then reverses along the 87.97-foot radius for 94.26 feet. It approximates survey north with map north. A plots roughly 52 feet from the southeast corner of the 807 parcel. The displayed 15-foot circles have no statistical confidence level.
+
+The [Esri imagery metadata](https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/8) at 807 identify Nearmap Metro, source date April 9, 2026, release 2026.R12. The aerial cannot verify the pipes. Avoid traffic and leave any markers undisturbed. See [Confluence Land Surveying’s photo gallery](https://confluencesurvey.com/monument-gallery) for examples of different monument types.
+
 [Record of Survey 168, page 19](../../Surveys/RS168-019.pdf) covers part of Block 16, Lot 35. [Thomas Iacobellis, PLS 4574](Waldorf-Signature.png), surveyed it in December 1998. The county filed it November 1, 1999. **FD** means found and **I.P.** means iron pipe. **Set** identifies a new marker placed during the survey.
 
 The two ¾-inch pipes on the bend were already there. The survey accepts one at the point of reverse curvature (PRC), where the curve changes direction, and one as a point on the roadway centerline. Both callouts say “no reference.” The installer and installation date are unknown.
