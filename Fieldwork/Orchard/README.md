@@ -38,6 +38,23 @@ The 1930 map shows a 20-foot strip at the southeast edge of the property, runnin
 
 Three overlapping photographs from May 31, 1994 show a light clearing near the former house. Compare [6858-59](Records/861-1994-6858-59.jpg), [6858-60](Records/861-1994-6858-60.jpg) and [6858-93](Records/861-1994-6858-93.jpg). These are three views on one day. The nearby 1991 frame falls short of the site. The [frame index](Records/861-Frames.csv) lists original UCSB TIFF links, file digests and approximate crop centers in pixels from the top left. The timeline uses matched neighborhood features, a local rotation and scale, and a modern parcel outline. Allow several metres of offset and larger errors near edges. Tree cover limits interpretation of small structures.
 
+### Who bought 861 in 1993?
+
+**Mario E. Antonini, as trustee, is the likely buyer of record.** The [Los Angeles County recorder index via NETR](https://datastore.netronline.com/ladocs) returned these entries using the grantee and date. Both dates match the [sale history for 861](https://www.redfin.com/CA/La-Canada-Flintridge/861-Flintridge-Ave-91011/home/7249845).
+
+| Recording date | Instrument | Grantor | Grantee |
+| --- | --- | --- | --- |
+| April 7, 1993 | 19930653593 | Paul Robert Masson and Susie Yasue Masson, trustees, Paul and Susie Family Trust | Mario E. Antonini, trustee |
+| February 18, 2004 | 20040367974 | Mario E. Antonini, trustee | Mary Louise Unanue |
+
+This is a strong index match. Pre-2009 entries here lack parcel identifiers, and the deed images require login. Unanue also received a separate deed that day (20040367973). Confirm both target instruments against [Exhibit A, packet p. 61](https://lacanadaflintridge-ca.granicus.com/MetaViewer.php?view_id=4&clip_id=260&meta_id=24368#page=61), a portion of Lot 13, Block 5, with a 313.41-foot northern boundary. The trustee designation does not establish who the beneficiaries were.
+
+The April 1993 transfer falls within the demolition interval. The county's documented denial concerned Unanue's later proposal, with plans dated September 12, 2004. No evidence located so far identifies who authorized demolition or when either earlier party first learned about wastewater constraints.
+
+[Packet p. 65](https://lacanadaflintridge-ca.granicus.com/MetaViewer.php?view_id=4&clip_id=260&meta_id=24368#page=65) records a June 5, 2019 public health response under COR 191537. The cover email alone does not establish what was in the attachment. Suggested follow-up to the [county health records office](https://publichealth.lacounty.gov/cor/), unsent.
+
+> Please provide the releasable records produced under COR 191537 for 861 Flintridge Avenue, La Cañada Flintridge, APN 5821-007-011, and any 1992–2004 onsite sewage applications, percolation reports, plan reviews, denials, correction notices or dated correspondence identifying when the owner or applicant was advised of wastewater constraints. Please include any legacy parcel files predating the 2004 application.
+
 ### The lawsuit concerned rebuilding
 
 In *Unanue v. County of Los Angeles*, Los Angeles Superior Court EC 040 099, the later owner challenged the county's denial of an alternative wastewater system. The settlement describes a January 2005 filing, a site without public sewer access, and proposed soil replacement and percolation tests. It records no causal link between those wastewater issues and the earlier demolition. See pp. 38–45 and the separate conditional sewer easement agreement beginning on p. 46.
