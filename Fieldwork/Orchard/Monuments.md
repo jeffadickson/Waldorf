@@ -4,6 +4,8 @@
 
 ## Waldorf Road near 807
 
+**Boundary correction.** The [CalCivic comparison](../Waldorf/CalCivic/README.md) and [corner aerial](../Waldorf/Waldorf-Corners.jpg) show why the outline now combines assessment parcels 031 and 032. The three pipe positions are unchanged.
+
 [Open the April 2026 aerial and matching survey detail](../Waldorf/Waldorf-Pipes.jpg). Marker 1 is the circled A in the original survey. Markers 2 and 3 are display numbers for the two ¾-inch pipes. The original survey uses letters B and C for other features.
 
 The overlay uses the southwest corner of Lot 24, Block 4 of Tract 9575 in the [July 2026 county parcel layer](https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Parcels_July_2026/FeatureServer/1). The estimate for A offsets 15 feet to the centerline and about 10 feet back along the curve. From A the reconstruction follows the 496.91-foot radius (10.07 plus 242.83 feet of arc), then reverses along the 87.97-foot radius for 94.26 feet. It approximates survey north with map north. A plots roughly 52 feet from the southeast corner of the 807 parcel. The displayed 15-foot circles have no statistical confidence level.

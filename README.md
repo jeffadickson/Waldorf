@@ -1,5 +1,7 @@
 # Waldorf Road | A hillside history
 
+[CalCivic survey, DWG and slope analysis](Fieldwork/Waldorf/CalCivic/README.md) · [Five corners and power pole](Fieldwork/Waldorf/Waldorf-Corners.jpg)
+
 [Waldorf iron pipes and orchard bolts](Fieldwork/Orchard/Monuments.md) · [26 verified county scans](Fieldwork/Orchard/Survey-Index.md)
 
 [Orchard, Rustic Lane and the Columbo house](Fieldwork/Orchard/README.md) · [1928 aerial and recorded map](Fieldwork/Orchard/Flintridge-Orchard-1928.pdf)
