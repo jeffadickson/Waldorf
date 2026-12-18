@@ -12,6 +12,12 @@ Neither the tree spacing nor the faint signatures on the available scan identify
 
 ### The subdivision happened in stages
 
+Ten current assessor parcels trace the tract in the [county extract](Data/Parcels.json). All share the prefix 5657-011. The two parcels without street addresses in the extract are labeled by suffix. The later parcels include part of vacated Rustic Lane, so today's outer boundary differs slightly from the 1930 tract.
+
+![Ten parcels and former Rustic Lane](Orchard-Parcels.png)
+
+[Survey monuments and original callouts](Monuments.md) · [Verified county scans](Survey-Index.md)
+
 | Recorded | What the evidence shows |
 | --- | --- |
 | 1930 | Tract 10060 establishes the outline. The present lots came later. |
@@ -28,9 +34,16 @@ Neither the tree spacing nor the faint signatures on the available scan identify
 
 The reported barn just off Chevy Chase is a field observation. If it is directly opposite Durham or a short distance west, the first property to check is 882 Flintridge (5657-011-009). The 1928 aerial shows several roof shapes near the lower end of the drive. Trees obscure much of the modern frontage. A building card or a ground photograph would help distinguish a surviving barn from garages and later outbuildings. The survey shows lot lines only.
 
-The 1930 map shows a 20-foot strip at the southeast edge of the property, running about 206 feet between Chevy Chase and Flintridge. In the [parcel descriptions](Data/Parcels.json), 828 Flintridge includes half of the adjoining vacated alley. On the other side, 770 Flintridge and 3900 Chevy Chase explicitly refer to the vacated Rustic Lane centerline, with a division 132.30 feet from Chevy Chase. Search for “RUST1C” in the county text. The former corridor survives in the boundaries. Whether it ever opened to traffic and the date of vacation remain unresolved. Look for a county vacation order indexed under Block 8 Lot 1 and adjacent Block 9.
+The [1914 survey already names Rustic Lane](Rustic-1914.png) on PDF page 9 of the Flintridge plat. The 1930 map shows a 20-foot strip at the southeast edge of the property, running about 206 feet between Chevy Chase and Flintridge. In the [parcel descriptions](Data/Parcels.json), 828 Flintridge includes half of the adjoining vacated alley. On the other side, 770 Flintridge and 3900 Chevy Chase explicitly refer to the vacated Rustic Lane centerline, with a division 132.30 feet from Chevy Chase. Search for “RUST1C” in the county text. The former corridor survives in the boundaries. Whether it ever opened to traffic and the date of vacation remain unresolved. Look for a county vacation order indexed under Block 8 Lot 1 and adjacent Block 9.
 
 ## The Columbo house at 861 Flintridge
+
+**1946 is the best current estimate.** The [county extract](Data/Parcels.json) gives YearBuilt1 as 1946 for APN 5821-007-011. The main house site looks open in 1944 and a roof is visible in 1952. The parcel date alone cannot identify the building with certainty. A construction permit would settle the date. No continuous, clearly graded Rustic Lane stands out in these frames. Tree cover could conceal a track.
+
+![Six early aerials](861-Early-Aerials.jpg)
+
+UCSB Library full-resolution TIFFs by frame year — [1928](https://mil.library.ucsb.edu/ap_images/c-300/c-300_k-249.tif) · [1938](https://mil.library.ucsb.edu/ap_images/axj-1938/axj-1938_72-45.tif) · [1944](https://mil.library.ucsb.edu/ap_images/ddf-1944/ddf-1944_7-91.tif) · [1952](https://mil.library.ucsb.edu/ap_images/axj-1952/axj-1952_6k-81.tif) · [1956](https://mil.library.ucsb.edu/ap_images/c-22555/c-22555_8-34.tif) · [1960](https://mil.library.ucsb.edu/ap_images/c-23870/c-23870_1168.tif)
+
 
 **The main house came down between October 1992 and January 1994.** The [2008 settlement, recital C](Records/861-Settlement-pp38-39.pdf) gives this range and describes a roughly 4,000-square-foot house and a surviving 850-square-foot cabana identified on a 1970 permit. See [the full City Council packet, August 6, 2019, item 10, PDF page 38](https://lacanadaflintridge-ca.granicus.com/MetaViewer.php?view_id=4&clip_id=260&meta_id=24368#page=38). A local recollection puts the demolition around 1992. An April 7, 1993 sale falls inside the interval. The evidence does not establish which owner removed the house or why.
 
